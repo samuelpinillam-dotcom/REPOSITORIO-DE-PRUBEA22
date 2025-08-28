@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Evento Click</title>
+  <link rel="stylesheet" href="ejercicio.css">
+</head>
+
+<body>
+    
+    <h1>QUE NO SE NOTE LA PEREZA XD </h1>
+
+  <button id="miBoton">presiona</button>
+  <button id="correr">=></button>
+
+
+
+  <p id="mensaje"></p>
+   <button id="sexo" onclick="document.getElementById('myImage').src='images (1).jpg'">Turn on the light</button>
+
+<img id="myImage" src="images (1).jpgf" style="width: 200px">
+
+<button id="sexo" onclick="document.getElementById('myImage').src='images (2).jpg'">Turn off the light</button>
+
+<img id="correr" src="descarga (1).jpg" alt="mover imagen">
+
+  <script>
+    
+  
+
+    const boton = document.getElementById('miBoton');
+    const mensaje = document.getElementById('mensaje');
+    
+
+  
+    boton.addEventListener('click', function() {
+      mensaje.textContent = '¡Has hecho clic en el botón!',
+       mensaje.style.backgroundColor = 'lightblue';
+     
+    });
+
+    
+  
+    const imagen = document.getElementById('correr');
+    let leftPos = 0;
+    let topPos = 0;
+
+    document.addEventListener('keydown'), (event) => {
+      const step = 10; 
+    }
+      switch(event.key) {
+        case 'ArrowRight':
+          leftPos += step;
+          break;
+        case 'ArrowLeft':
+          leftPos -= step;
+          break;
+        case 'ArrowUp':
+          topPos -= step;
+          break;
+        case 'ArrowDown':
+          topPos += step;
+          break;
+      }
+ 
+
+
+    
+    
+  </script>
+
+ 
+
+
+</body>
+  
+</html>
